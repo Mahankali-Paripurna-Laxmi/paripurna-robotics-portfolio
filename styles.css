@@ -1,88 +1,200 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-:root{font-family:"DM Sans",sans-serif;color:#edf0fb;background:#090d18;font-synthesis:none;text-rendering:optimizeLegibility;--bg:#090d18;--panel:#101726;--line:rgba(167,180,215,.14);--muted:#9aa6bd;--purple:#9b7bff;--cyan:#64d8e8;--white:#f4f5fb}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;min-width:320px;background:var(--bg)}a{color:inherit;text-decoration:none}.site-shell{overflow:hidden;position:relative}.ambient{position:absolute;pointer-events:none;filter:blur(90px);opacity:.17;border-radius:50%;z-index:0}.ambient-one{width:450px;height:450px;background:#7545ff;top:100px;right:-180px}.ambient-two{width:400px;height:400px;background:#087e9c;top:1600px;left:-220px}.section-wrap,.topbar{width:min(1160px,calc(100% - 48px));margin:0 auto;position:relative;z-index:1}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font:700 13px "Space Grotesk";letter-spacing:1.7px}.brand-mark{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#9b7bff,#5d4bc2);font-size:17px;letter-spacing:-1px;color:white}.brand-dot{color:var(--cyan)}.nav{display:flex;align-items:center;gap:27px;color:#aeb8cb;font-size:12px}.nav a:hover,.contact-links a:hover{color:white}.nav-cta{display:flex;align-items:center;gap:6px;color:#fff!important;border:1px solid rgba(155,123,255,.5);border-radius:8px;padding:10px 13px}.menu-toggle{display:none;background:none;color:white;border:0}.hero{min-height:680px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;padding-top:55px;padding-bottom:80px}.eyebrow,.section-kicker,.project-type,.timeline-date{font:600 10px "Space Grotesk";letter-spacing:2px;color:var(--cyan)}.eyebrow{display:flex;align-items:center;gap:10px}.status-dot{width:7px;height:7px;background:#69e4b5;border-radius:50%;box-shadow:0 0 14px #69e4b5}.hero h1{font:600 clamp(52px,7vw,86px)/1.02 "Space Grotesk";letter-spacing:-5px;margin:26px 0 22px}.gradient-text{background:linear-gradient(100deg,#a98cff,#65d9e8);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-sub{max-width:570px;color:#aab5c9;font-size:16px;line-height:1.85}.hero-sub strong{color:#fff;font-weight:600}.hero-actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;gap:10px;padding:13px 17px;border-radius:8px;font-size:12px;font-weight:700;transition:.2s}.button:hover{transform:translateY(-2px)}.button-primary{background:linear-gradient(110deg,#9875ff,#6d62d9);color:white;box-shadow:0 10px 28px #765de633}.button-ghost{border:1px solid var(--line);color:#e6eafa}.hero-meta{display:flex;align-items:center;gap:17px;margin-top:40px;color:#8d9ab2;font-size:11px}.hero-meta span{display:flex;align-items:center;gap:7px}.meta-divider{height:15px;width:1px;background:var(--line)}.hero-art{height:440px;position:relative;display:grid;place-items:center}.orbit{position:absolute;border:1px solid rgba(144,129,255,.22);border-radius:50%;transform:rotate(-25deg)}.orbit-a{width:360px;height:360px}.orbit-b{width:280px;height:410px;border-color:rgba(92,212,231,.22);transform:rotate(48deg)}.orbit-c{width:440px;height:210px;transform:rotate(68deg);border-style:dashed}.core{width:170px;height:170px;border:1px solid #a78bfa66;border-radius:36px;background:linear-gradient(145deg,#1b2140,#10182a);box-shadow:0 0 80px #8b5cf733,inset 0 0 35px #8b5cf71a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:13px;color:#bdaaff;z-index:1}.core span{font:600 9px/1.6 "Space Grotesk";letter-spacing:2px;text-align:center;color:#aebbd2}.float-chip{position:absolute;font:600 9px "Space Grotesk";letter-spacing:1.2px;padding:9px 12px;border-radius:6px;background:#151d30;border:1px solid var(--line);color:#c8d0e3}.chip-one{top:64px;left:12px}.chip-two{right:0;top:180px}.chip-three{bottom:65px;left:45px}.art-grid{position:absolute;inset:0;background-image:radial-gradient(#aab4d522 1px,transparent 1px);background-size:22px 22px;mask-image:radial-gradient(ellipse,black,transparent 70%);z-index:-1}.scroll-note{position:absolute;bottom:26px;left:0;color:#69758d;font:600 9px "Space Grotesk";letter-spacing:2px;display:flex;align-items:center;gap:10px}.scroll-note span{height:1px;width:35px;background:var(--purple)}.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0d1321;overflow:hidden}.ticker-track{display:flex;justify-content:space-around;gap:36px;white-space:nowrap;padding:18px 0;color:#aab5ca;font:600 10px "Space Grotesk";letter-spacing:2px}.ticker-track span{display:flex;align-items:center;gap:27px}.ticker-track b{color:var(--purple);font-size:14px}.content-section{padding-top:112px;padding-bottom:15px}.section-kicker{margin-bottom:25px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}.content-section h2,.contact-inner h2{font:600 clamp(34px,4.5vw,52px)/1.12 "Space Grotesk";letter-spacing:-2px;margin:0}.muted-heading{color:#66738c}.about-text p,.section-heading>p,.project-card>p,.timeline-card p,.research-item p,.contact-inner>p{font-size:13px;line-height:1.9;color:#9ca9c0;margin:0 0 15px}.quick-facts{display:flex;gap:34px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}.quick-facts div{display:flex;flex-direction:column;gap:5px}.quick-facts strong{font:600 16px "Space Grotesk";color:#f2f3fa}.quick-facts span{font-size:10px;color:#7f8ca5}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:34px}.section-heading>p{max-width:330px;margin:0}.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.skill-card,.project-card,.timeline-card{background:linear-gradient(145deg,#121b2b,#0e1523);border:1px solid var(--line);border-radius:12px}.skill-card{padding:24px;min-height:160px;position:relative}.skill-index{font:600 10px "Space Grotesk";color:#7b6bd0}.skill-card h3{font:600 16px "Space Grotesk";margin:17px 0 15px}.tag-list{display:flex;flex-wrap:wrap;gap:7px}.tag{border:1px solid rgba(153,169,202,.16);background:#172136;color:#aab8d0;border-radius:5px;padding:6px 8px;font-size:9px}.projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.project-card{padding:25px;display:flex;flex-direction:column;min-height:315px;transition:.25s}.project-card:hover,.skill-card:hover{border-color:#8c78e766;transform:translateY(-3px)}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}.project-number{font:600 10px "Space Grotesk";color:#76839b}.project-icon,.research-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:#8b5cf71c;color:#b69cff}.project-type{font-size:9px;letter-spacing:1.5px}.project-card h3,.timeline-card h3,.research-item h3{font:600 21px "Space Grotesk";letter-spacing:-.5px;margin:10px 0}.project-card>p{font-size:12px;flex:1}.project-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:22px;padding-top:15px;border-top:1px solid var(--line)}.status-pill{font:600 9px "Space Grotesk";letter-spacing:1px;color:#7ce0c0;background:#16332f;border:1px solid #286452;border-radius:30px;padding:6px 9px}.status-pill.progress{color:#d7b8ff;background:#2a2042;border-color:#56417d}.project-arrow{color:#8794ad}.timeline-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.timeline-grid h2{font:600 25px "Space Grotesk";margin:0 0 20px}.timeline-card{padding:26px}.timeline-date{font-size:9px}.timeline-card h3{margin:13px 0 4px}.timeline-org{font-size:12px;color:#c3cce0;margin-bottom:18px}.timeline-card ul{padding-left:18px;margin:0 0 20px;color:#9ca9c0;font-size:12px;line-height:1.9}.education-score{display:flex;align-items:center;gap:9px;color:#c2b0ff;margin:20px 0 14px;font-size:13px}.small-note{font-size:11px!important}.research-list{border-top:1px solid var(--line)}.research-item{display:grid;grid-template-columns:48px 1fr 40px;gap:20px;align-items:start;padding:25px 0;border-bottom:1px solid var(--line)}.research-icon{width:42px;height:42px}.research-item h3{font-size:17px;max-width:750px}.research-item p{max-width:750px;margin:0}.research-count{font:600 12px "Space Grotesk";color:#67758f;text-align:right}.contact-section{margin-top:115px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 50% 100%,#35235a55,transparent 60%),#0d1321}.contact-inner{padding-top:85px;padding-bottom:85px;text-align:center}.contact-inner .section-kicker{margin-bottom:22px}.contact-inner h2{font-size:clamp(42px,6vw,68px)}.contact-inner>p{max-width:490px;margin:22px auto 28px}.contact-links{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;margin-top:38px}.contact-links a{display:flex;align-items:center;gap:8px;color:#aab6ca;font-size:11px}.footer{min-height:95px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:#738099;font-size:10px}.back-top{font:600 9px "Space Grotesk";letter-spacing:1px;color:#aeb8cc}
-@media(max-width:850px){.nav{gap:15px}.hero{grid-template-columns:1fr .8fr}.hero-art{transform:scale(.85)}.about-grid{gap:35px}.skills-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:650px){.section-wrap,.topbar{width:calc(100% - 36px)}.topbar{height:70px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:62px;left:0;right:0;padding:18px;background:#111a2a;border:1px solid var(--line);border-radius:10px;flex-direction:column;align-items:stretch;z-index:5}.nav.nav-open{display:flex}.nav a{padding:8px}.nav-cta{justify-content:center}.hero{display:flex;flex-direction:column;align-items:stretch;min-height:auto;padding-top:80px;padding-bottom:70px}.hero h1{font-size:57px;letter-spacing:-3px}.hero-sub{font-size:14px}.hero-art{height:330px;margin-top:15px;transform:scale(.85)}.scroll-note{bottom:12px}.ticker-track{justify-content:flex-start;animation:marquee 24s linear infinite;width:max-content}.content-section{padding-top:78px}.about-grid,.timeline-grid{grid-template-columns:1fr;gap:25px}.section-heading{display:block}.section-heading>p{margin-top:14px}.skills-grid,.projects-grid{grid-template-columns:1fr}.skill-card{min-height:130px}.project-card{min-height:290px}.research-item{grid-template-columns:40px 1fr;gap:13px}.research-count{display:none}.contact-section{margin-top:80px}.contact-inner{padding-top:65px;padding-bottom:65px}.contact-links{flex-direction:column;align-items:center;gap:16px}.footer{padding-top:25px;padding-bottom:25px;flex-direction:column;align-items:flex-start}.footer>span{line-height:1.7}.back-top{align-self:flex-end}}
-@keyframes marquee{to{transform:translateX(-30%)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
-/* Robotics-first hero visual */
-.robot-stage{height:520px;position:relative;display:grid;place-items:center;isolation:isolate;overflow:visible}
-.robot-stage:before{content:"";position:absolute;width:390px;height:390px;border:1px solid #8b7aff30;border-radius:50%;box-shadow:0 0 0 34px #8b7aff08,0 0 0 70px #5ee4ef08;z-index:-2}
-.robot-stage:after{content:"";position:absolute;inset:8% 0;background-image:linear-gradient(#9aa8c014 1px,transparent 1px),linear-gradient(90deg,#9aa8c014 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(ellipse,black,transparent 72%);z-index:-3}
-.robot-halo{position:absolute;width:270px;height:390px;border-radius:50%;background:linear-gradient(180deg,#9b7bff22,#5ee4ef12);filter:blur(35px);z-index:-1}
-.humanoid-svg{height:94%;width:auto;max-width:100%;overflow:visible;filter:drop-shadow(0 12px 35px #5d69a544);z-index:1}
-.robot-label{position:absolute;z-index:2;background:#0e1728dd;border:1px solid #7f91b733;backdrop-filter:blur(10px);padding:10px 12px;border-radius:7px;color:#aebbd3;font:600 8px/1.55 "Space Grotesk";letter-spacing:1.1px;display:flex;align-items:center;gap:8px}
-.label-top{top:36px;left:0;color:#d9e6fb}.label-left{left:-5px;top:47%;display:block}.label-left b,.label-right b{display:block;font-size:17px;color:#a991ff;letter-spacing:0}.label-right{right:-3px;top:57%;display:block}.label-right b{color:#62dfe9}.label-bottom{bottom:28px;left:50%;transform:translateX(-50%);white-space:nowrap}
-.label-dot,.pulse-dot{width:6px;height:6px;border-radius:50%;background:#64e4d1;box-shadow:0 0 12px #64e4d1}
-.robot-scan{position:absolute;left:13%;right:13%;height:1px;background:linear-gradient(90deg,transparent,#65e4edaa,transparent);z-index:2;opacity:.7}
-.scan-one{top:28%;animation:robotScan 5s ease-in-out infinite}.scan-two{top:72%;animation:robotScan 5s ease-in-out infinite reverse;opacity:.35}
-.stage-cross{position:absolute;color:#65dfe9;font:20px "Space Grotesk";opacity:.7}.cross-a{top:18%;right:16%}.cross-b{bottom:20%;left:14%}
-@keyframes robotScan{0%,100%{transform:translateY(-35px);opacity:0}50%{transform:translateY(55px);opacity:.8}}
-.hero{grid-template-columns:1fr 1fr}.hero h1{max-width:650px}
-@media(max-width:850px){.robot-stage{transform:scale(.9);transform-origin:center}.hero{grid-template-columns:1fr 1fr}}
-@media(max-width:650px){.robot-stage{height:390px;margin-top:8px;transform:scale(.88);transform-origin:top center;margin-bottom:-35px}.robot-stage:before{width:300px;height:300px}.label-top{top:10px;left:2px}.label-left{left:-4px;top:43%}.label-right{right:-4px;top:54%}.label-bottom{bottom:12px}.humanoid-svg{height:100%}}
+import React from "react";
+import { createRoot } from "react-dom/client";
+import {
+  ArrowUpRight, Github, Linkedin, Mail, MapPin, Download, Cpu, Bot,
+  Code2, BrainCircuit, RadioTower, ExternalLink, GraduationCap,
+  BriefcaseBusiness, BookOpen, ChevronRight, Menu, X
+} from "lucide-react";
+import "./styles.css";
 
-/* Bright robotics lab theme */
-:root{color:#17233d;background:#f6f8ff;--bg:#f6f8ff;--panel:#ffffff;--line:rgba(53,79,128,.16);--muted:#52627d;--purple:#7652e8;--cyan:#078eae;--white:#17233d}
-body{background:radial-gradient(ellipse at 78% 8%,#e8e1ff 0,transparent 30%),radial-gradient(ellipse at 8% 38%,#dcf7ff 0,transparent 26%),#f6f8ff;color:#17233d}
-.ambient{opacity:.3;filter:blur(100px)}.ambient-one{background:#a98cff}.ambient-two{background:#62d8ec}
-.topbar{border-bottom-color:var(--line)}.brand{color:#17233d}.brand-mark{background:linear-gradient(135deg,#7957ed,#13b8d0);box-shadow:0 7px 20px #8064e533}.brand-dot{color:#079db8}
-.nav{color:#53627c}.nav a:hover,.contact-links a:hover{color:#6545d8}.nav-cta{color:#fff!important;background:linear-gradient(110deg,#7957ed,#169fbd);border:0;box-shadow:0 8px 22px #7256df2b}.menu-toggle{color:#243653}
-.eyebrow,.section-kicker,.project-type,.timeline-date{color:#078eae}.status-dot{background:#16b99b;box-shadow:0 0 13px #16b99b}
-.hero h1{color:#17233d}.gradient-text{background:linear-gradient(100deg,#7957ed,#079fbd 75%,#13b99d);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-sub{color:#52627d}.hero-sub strong{color:#17233d}.button-primary{background:linear-gradient(110deg,#7957ed,#168eaf);box-shadow:0 10px 25px #7655df30}.button-ghost{border-color:#cbd5e8;color:#273957;background:#ffffffb8}.hero-meta{color:#65748e}.meta-divider{background:#cbd5e8}
-.robot-stage:before{border-color:#8c75e94a;box-shadow:0 0 0 34px #8b7aff0b,0 0 0 70px #5ee4ef0a}.robot-stage:after{background-image:linear-gradient(#6078a514 1px,transparent 1px),linear-gradient(90deg,#6078a514 1px,transparent 1px)}.robot-halo{background:linear-gradient(180deg,#b5a2ff55,#7de7f044)}.humanoid-svg{filter:drop-shadow(0 14px 28px #5067a52b)}
-.robot-label{background:#ffffffeb;border-color:#9aadd04d;color:#40516e;box-shadow:0 8px 25px #3d538b12}.label-top{color:#263957}.label-left b{color:#7957ed}.label-right b{color:#078eae}.label-dot,.pulse-dot{background:#10b99b;box-shadow:0 0 10px #10b99b}.robot-scan{background:linear-gradient(90deg,transparent,#079fbd99,transparent)}.stage-cross{color:#079fbd}
-.ticker{background:#eaf0ff;border-color:#d4deef}.ticker-track{color:#52627d}.ticker-track b{color:#7957ed}
-.content-section h2,.contact-inner h2{color:#17233d}.muted-heading{color:#8390a7}.about-text p,.section-heading>p,.project-card>p,.timeline-card p,.research-item p,.contact-inner>p{color:#596983}.quick-facts{border-top-color:var(--line)}.quick-facts strong{color:#17233d}.quick-facts span{color:#71809a}
-.skill-card,.project-card,.timeline-card{background:linear-gradient(145deg,#ffffff,#f0f4ff);border-color:#d9e1f0;box-shadow:0 9px 28px #435b8b0a}.skill-index{color:#7957ed}.skill-card h3,.project-card h3,.timeline-card h3,.research-item h3{color:#1d2c49}.tag{border-color:#d7e0f0;background:#eaf0fb;color:#4d5f7c}.project-number{color:#71809a}.project-icon,.research-icon{background:#eee9ff;color:#7652e8}.project-card:hover,.skill-card:hover{border-color:#947de8;box-shadow:0 15px 32px #5368a51a}.status-pill{color:#087f69;background:#e3f8f1;border-color:#b4e9d9}.status-pill.progress{color:#7046c6;background:#f0eaff;border-color:#d7c8ff}.project-arrow{color:#647590}.project-bottom{border-top-color:var(--line)}
-.timeline-grid h2{color:#1d2c49}.timeline-org{color:#465a79}.timeline-card ul{color:#596983}.education-score{color:#7046c6}.research-list{border-top-color:var(--line)}.research-item{border-bottom-color:var(--line)}.research-count{color:#8491a7}
-.contact-section{background:radial-gradient(ellipse at 50% 100%,#dcd3ff 0,transparent 62%),linear-gradient(120deg,#eaf6ff,#f1edff);border-color:#d5deef}.contact-links a{color:#53627d}.footer{color:#73819a}.back-top{color:#53627d}
-@media(max-width:650px){.nav{background:#fff;border-color:#d8e1f0;box-shadow:0 15px 35px #33466b1a}}
+const GITHUB = "https://github.com/mahankalipari-eng";
+const LINKEDIN = "https://www.linkedin.com/in/mahankali-paripurna-laxmi-7794b336b/";
+const EMAIL = "2420040061@klh.edu.in";
 
-/* Bright robotics theme */
-:root{color:#20243a;background:#f7f8ff;--bg:#f7f8ff;--panel:#ffffff;--line:rgba(76,83,130,.16);--muted:#68708b;--purple:#7656e8;--cyan:#08a9c4;--white:#20243a}
-body{background:#f7f8ff;color:#20243a}
-.ambient-one{background:#a995ff;opacity:.18}.ambient-two{background:#5bd9e8;opacity:.13}
-.topbar{border-bottom-color:#dfe2f2}
-.brand-mark{background:linear-gradient(135deg,#8d6cf5,#4c8fe9)}
-.nav{color:#59617c}.nav a:hover,.contact-links a:hover{color:#6e4de0}
-.nav-cta{color:#6445d2!important;border-color:#b9a9f4;background:#f0edff}
-.eyebrow,.section-kicker,.project-type,.timeline-date{color:#168fa7}
-.status-dot{background:#20c7a1;box-shadow:0 0 14px #20c7a1}
-.hero-sub,.about-text p,.section-heading>p,.project-card>p,.timeline-card p,.research-item p,.contact-inner>p{color:#626b86}
-.hero-sub strong{color:#282d48}
-.gradient-text{background:linear-gradient(100deg,#7958e8,#079fbd);-webkit-background-clip:text;background-clip:text;color:transparent}
-.button-primary{background:linear-gradient(110deg,#805ce9,#348bdc);box-shadow:0 10px 28px #765de633}
-.button-ghost{border:1px solid #d9dcef;color:#414966;background:#fff}
-.hero-meta{color:#68718b}
-.ticker{border-color:#e0e3f2;background:#eeeffb}
-.ticker-track{color:#626b86}.ticker-track b{color:#805ce9}
-.muted-heading{color:#9299b0}
-.quick-facts{border-top-color:#e0e3f2}.quick-facts strong{color:#303550}.quick-facts span{color:#737b95}
-.skill-card,.project-card,.timeline-card{background:linear-gradient(145deg,#fff,#f5f6ff);border:1px solid #e1e3f2;box-shadow:0 8px 28px #424b7b0b}
-.skill-index{color:#8064df}.skill-card h3{color:#303550}
-.tag{border:1px solid #e0e2f1;background:#f0f2fc;color:#5f6883}
-.project-card h3,.timeline-card h3,.research-item h3{color:#303550}
-.project-number{color:#7b839d}
-.project-icon,.research-icon{background:#eeeaff;color:#7758dc}
-.project-bottom{border-top-color:#e4e6f2}
-.status-pill{color:#16856d;background:#e7f8f2;border-color:#b9e9d9}
-.status-pill.progress{color:#7650bd;background:#f2ebff;border-color:#d9c8fb}
-.project-arrow{color:#6f5bd1}
-.timeline-org{color:#59627e}.timeline-card ul{color:#626b86}
-.education-score{color:#7658d9}
-.research-list{border-top-color:#e0e3f2}.research-item{border-bottom-color:#e0e3f2}
-.research-count{color:#8790aa}
-.contact-section{border-color:#e0e3f2;background:radial-gradient(ellipse at 50% 100%,#c9bcff66,transparent 60%),#eff1ff}
-.contact-links a{color:#626b86}
-.footer{color:#7d849c}.back-top{color:#6652c5}
-.robot-stage:before{border-color:#9075ef45;box-shadow:0 0 0 34px #8b7aff0c,0 0 0 70px #5ee4ef0b}
-.robot-label{background:#ffffffed;border-color:#d7d9ee;color:#58617d;box-shadow:0 8px 24px #343d7214}
-.label-top{color:#39415d}.robot-halo{background:linear-gradient(180deg,#9b7bff30,#5ee4ef1c)}
-.project-link{color:inherit;cursor:pointer;position:relative}
-.project-link:hover{border-color:#9c88ed;transform:translateY(-5px);box-shadow:0 18px 38px #5a4ba51b}
-.project-link:focus-visible{outline:3px solid #8b6cf0;outline-offset:4px}
-.project-open-label{display:inline-flex;align-items:center;gap:6px;color:#6e55d5;font:700 9px "Space Grotesk";letter-spacing:1px}
-.project-link:hover .project-open-label{color:#079fbd}
-.nav a:hover{color:#6e4de0}
-@media(max-width:650px){.nav{background:#fff;border-color:#e0e3f2;box-shadow:0 12px 30px #29345a18}.nav a{color:#59617c}.nav-cta{color:#6445d2!important}}
+const projects = [
+  {
+    number: "01", type: "ROBOTICS · EMBEDDED SYSTEMS", title: "13-DOF Humanoid Robot",
+    description: "A team-built humanoid robot designed around ESP32 and coordinated servo control. Led a four-member team and worked on movement sequencing, embedded programming and hardware integration.",
+    tags: ["ESP32", "Arduino", "C/C++", "Servo Motors", "Bluetooth"],
+    icon: Bot, status: "PROJECT", link: "https://github.com/mahankalipari-eng/13DOF-Humanoid-Robot"
+  },
+  {
+    number: "02", type: "AUTONOMOUS NAVIGATION", title: "Warehouse Robot Navigation",
+    description: "A Webots warehouse simulation using a TurtleBot3 Burger and LiDAR-based obstacle detection. The project explores A*, Dijkstra and D* Lite path planning across different obstacle-density conditions, with a focus on path and motion energy evaluation.",
+    tags: ["Webots", "TurtleBot3", "LiDAR", "A*", "Dijkstra", "D* Lite"],
+    icon: RadioTower, status: "IN PROGRESS"
+  },
+  {
+    number: "03", type: "AI · PREDICTIVE ANALYTICS", title: "NEXUS-AI",
+    description: "An interactive warehouse intelligence prototype for travel-time prediction, anomaly detection and adaptive route planning. Model evaluation uses synthetic simulation data and metrics including MAE, RMSE and R².",
+    tags: ["Python", "Streamlit", "Machine Learning", "Anomaly Detection"],
+    icon: BrainCircuit, status: "PROTOTYPE", link: "https://github.com/mahankalipari-eng/nexus-AI"
+  },
+  {
+    number: "04", type: "FULL-STACK · HEALTHCARE", title: "MediQueue",
+    description: "A hospital queue and appointment management application with a React frontend, Node.js/Express backend and MongoDB Atlas database. Includes patient authentication and work on ML-based waiting-time prediction concepts.",
+    tags: ["React", "Node.js", "Express", "MongoDB", "Python"],
+    icon: Code2, status: "PROJECT"
+  },
+  {
+    number: "05", type: "MACHINE LEARNING", title: "Iris Flower Prediction",
+    description: "A supervised-learning classification project using the Iris dataset, covering data preparation, model training, prediction and classification evaluation.",
+    tags: ["Python", "Scikit-learn", "Classification"],
+    icon: BrainCircuit, status: "PROJECT"
+  },
+  {
+    number: "06", type: "COMPUTER VISION · SMART SYSTEMS", title: "AI-Based Smart Traffic Signal",
+    description: "Explored an intelligent traffic-management concept using AI-based vehicle detection and adaptive signal control as part of a Smart India Hackathon initiative.",
+    tags: ["Python", "YOLO", "AI/ML", "Computer Vision"],
+    icon: RadioTower, status: "CONCEPT"
+  }
+];
+
+const skills = [
+  ["Programming", "C", "C++", "Python", "Java"],
+  ["HDL & Digital Design", "Verilog HDL", "RTL Design Concepts", "Digital Electronics", "FPGA Fundamentals"],
+  ["Embedded Systems", "ESP32", "Arduino", "Bluetooth", "Sensor Integration", "Servo Control"],
+  ["Robotics", "Webots", "TurtleBot3", "LiDAR", "Path Planning", "Obstacle Avoidance"],
+  ["AI & Machine Learning", "Scikit-learn", "Classification", "Regression", "Data Preprocessing", "Model Evaluation"],
+  ["Web & Tools", "React.js", "Node.js", "Express.js", "Streamlit", "MongoDB", "Git", "GitHub"]
+];
+
+function RobotVisual() {
+  return (
+    <div className="robot-stage" aria-label="Futuristic humanoid robot technical illustration">
+      <div className="robot-halo"/>
+      <div className="robot-scan scan-one"/>
+      <div className="robot-scan scan-two"/>
+      <div className="robot-label label-top"><span className="label-dot"/> 13-DOF HUMANOID PLATFORM</div>
+      <svg className="humanoid-svg" viewBox="0 0 430 520" role="img" aria-label="Stylized humanoid robot">
+        <defs>
+          <linearGradient id="botMetal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#e5eaff"/><stop offset=".42" stopColor="#8798bd"/><stop offset="1" stopColor="#303d60"/></linearGradient>
+          <linearGradient id="botDark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#384b70"/><stop offset="1" stopColor="#111b31"/></linearGradient>
+          <linearGradient id="botGlow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#9d7cff"/><stop offset="1" stopColor="#5ee4ef"/></linearGradient>
+          <filter id="botShadow"><feGaussianBlur stdDeviation="8"/></filter>
+        </defs>
+        <ellipse cx="215" cy="487" rx="112" ry="16" fill="#54dce8" opacity=".16" filter="url(#botShadow)"/>
+        {/* antenna and head */}
+        <path d="M215 47V70" stroke="#8da3ca" strokeWidth="5" strokeLinecap="round"/>
+        <circle cx="215" cy="40" r="7" fill="#62e5ed" stroke="#d6ffff" strokeWidth="2"/>
+        <path d="M174 91 Q174 72 193 68 L237 68 Q256 72 256 91 L250 145 Q246 161 230 165 L200 165 Q184 161 180 145Z" fill="url(#botMetal)" stroke="#d4e0f7" strokeWidth="2"/>
+        <path d="M183 105 Q215 89 247 105 L244 133 Q215 145 186 133Z" fill="#101a30" stroke="#7e91b7" strokeWidth="2"/>
+        <path d="M193 119h15m14 0h15" stroke="#68e5ee" strokeWidth="6" strokeLinecap="round"/>
+        <path d="M207 150h16" stroke="#a98cff" strokeWidth="3" strokeLinecap="round"/>
+        {/* neck and torso */}
+        <path d="M201 164h28v24h-28z" fill="url(#botDark)" stroke="#8da2c6" strokeWidth="2"/>
+        <path d="M169 188 Q215 171 261 188 L278 278 Q215 304 152 278Z" fill="url(#botMetal)" stroke="#c5d5f2" strokeWidth="2"/>
+        <path d="M183 199 Q215 188 247 199 L254 263 Q215 278 176 263Z" fill="url(#botDark)" stroke="#8398c0" strokeWidth="2"/>
+        <path d="M195 216h40v31h-40z" rx="5" fill="#111a2e" stroke="#6de3ec" strokeWidth="2"/>
+        <path d="M201 225h28m-28 8h20m-20 8h24" stroke="url(#botGlow)" strokeWidth="3" strokeLinecap="round"/>
+        <circle cx="215" cy="258" r="5" fill="#a88aff"/>
+        <path d="M158 203l-19 22 13 34 22-9m104-44 19 22-13 34-22-9" fill="url(#botDark)" stroke="#9eb1d2" strokeWidth="2"/>
+        {/* arms */}
+        <path d="M155 207L125 225 102 291" fill="none" stroke="url(#botMetal)" strokeWidth="23" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M275 207l30 18 23 66" fill="none" stroke="url(#botMetal)" strokeWidth="23" strokeLinecap="round" strokeLinejoin="round"/>
+        <circle cx="125" cy="225" r="15" fill="#253653" stroke="#a9bbdc" strokeWidth="3"/>
+        <circle cx="305" cy="225" r="15" fill="#253653" stroke="#a9bbdc" strokeWidth="3"/>
+        <circle cx="102" cy="291" r="12" fill="#263957" stroke="#9db0d2" strokeWidth="3"/>
+        <circle cx="328" cy="291" r="12" fill="#263957" stroke="#9db0d2" strokeWidth="3"/>
+        <path d="M102 301l-8 34 14 5 11-34m209-5 8 34-14 5-11-34" fill="url(#botDark)" stroke="#9db0d2" strokeWidth="2"/>
+        {/* hips and legs */}
+        <path d="M169 278 Q215 294 261 278 L252 320 Q215 338 178 320Z" fill="url(#botDark)" stroke="#a9bbdc" strokeWidth="2"/>
+        <circle cx="185" cy="321" r="13" fill="#273957" stroke="#9eafd0" strokeWidth="3"/>
+        <circle cx="245" cy="321" r="13" fill="#273957" stroke="#9eafd0" strokeWidth="3"/>
+        <path d="M185 332L176 405m69-73 9 73" stroke="url(#botMetal)" strokeWidth="29" strokeLinecap="round"/>
+        <path d="M176 405l-7 48m85-48 7 48" stroke="#52688f" strokeWidth="23" strokeLinecap="round"/>
+        <circle cx="176" cy="405" r="13" fill="#253653" stroke="#b3c5e4" strokeWidth="3"/>
+        <circle cx="254" cy="405" r="13" fill="#253653" stroke="#b3c5e4" strokeWidth="3"/>
+        <path d="M156 457h39l8 19q-21 12-56 0zM235 457h39l9 19q-21 12-56 0z" fill="url(#botDark)" stroke="#9fb3d7" strokeWidth="2"/>
+        <path d="M165 467h28m49 0h28" stroke="#5ee4ef" strokeWidth="3" strokeLinecap="round"/>
+        {/* joints and details */}
+        <path d="M165 220l-7 12m107-12 7 12M174 292h82M198 180h34" stroke="#62dce9" strokeWidth="3" opacity=".9"/>
+        <circle cx="215" cy="185" r="3" fill="#66e5ed"/>
+      </svg>
+      <div className="robot-label label-left"><b>13</b><span>DEGREES OF<br/>FREEDOM</span></div>
+      <div className="robot-label label-right"><b>ESP32</b><span>CONTROL<br/>SYSTEM</span></div>
+      <div className="robot-label label-bottom"><span className="pulse-dot"/> ROBOTICS / EMBEDDED / AI</div>
+      <div className="stage-cross cross-a">+</div><div className="stage-cross cross-b">+</div>
+    </div>
+  );
+}
+
+function App() {
+  const [menuOpen, setMenuOpen] = React.useState(false);
+  const nav = ["About", "Skills", "Projects", "Experience", "Research", "Contact"];
+  const closeMenu = () => setMenuOpen(false);
+
+  return (
+    <div className="site-shell">
+      <div className="ambient ambient-one" /><div className="ambient ambient-two" />
+      <header className="topbar">
+        <a className="brand" href="#home" onClick={closeMenu}><span className="brand-mark">P.</span><span>PARIPURNA<span className="brand-dot">/</span>ROBOTICS</span></a>
+        <button className="menu-toggle" aria-label="Toggle menu" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X/> : <Menu/>}</button>
+        <nav className={menuOpen ? "nav nav-open" : "nav"}>
+          {nav.map(item => <a key={item} href={`#${item.toLowerCase()}`} onClick={closeMenu}>{item}</a>)}
+          <a className="nav-cta" href={`mailto:${EMAIL}`}>Let's connect <ArrowUpRight size={15}/></a>
+        </nav>
+      </header>
+
+      <main>
+        <section className="hero section-wrap" id="home">
+          <div className="hero-copy">
+            <div className="eyebrow"><span className="status-dot"/> ECE ROBOTICS · EMBEDDED SYSTEMS · AI/ML</div>
+            <h1>Engineering the<br/><span className="gradient-text">future in motion.</span></h1>
+            <p className="hero-sub">I'm <strong>Mahankali Paripurna Laxmi</strong> — an ECE and Robotics student building at the intersection of humanoid robotics, embedded systems, intelligent navigation and AI/ML.</p>
+            <div className="hero-actions">
+              <a className="button button-primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a>
+              <a className="button button-ghost" href={`mailto:${EMAIL}`}><Mail size={16}/> Contact me</a>
+            </div>
+            <div className="hero-meta"><span><MapPin size={15}/> Hyderabad, India</span><span className="meta-divider"/><span>ECE · Robotics · AI/ML</span></div>
+          </div>
+          <RobotVisual />
+          <div className="scroll-note"><span/> SCROLL TO EXPLORE</div>
+        </section>
+
+        <section className="ticker" aria-label="Areas of interest"><div className="ticker-track">{["ROBOTICS","EMBEDDED SYSTEMS","FPGA & VERILOG","ARTIFICIAL INTELLIGENCE","AUTONOMOUS SYSTEMS","ROBOTICS","EMBEDDED SYSTEMS","FPGA & VERILOG"].map((x,i)=><span key={i}>{x}<b>✳</b></span>)}</div></section>
+
+        <section className="section-wrap content-section" id="about">
+          <div className="section-kicker">01 / ABOUT</div>
+          <div className="about-grid">
+            <h2>Curious by nature.<br/><span className="muted-heading">Engineer by practice.</span></h2>
+            <div className="about-text"><p>I'm currently pursuing a B.Tech in Electronics and Communication Engineering at KL University. I enjoy connecting ideas across hardware and software — from microcontrollers and digital logic to intelligent applications and robot navigation.</p><p>Through academic projects and an AI/ML internship, I've been building practical experience in programming, prototyping, simulation and problem-solving. I'm especially interested in hardware engineering, RTL design, design verification, robotics and embedded software.</p>
+              <div className="quick-facts"><div><strong>2024–2028</strong><span>B.Tech · ECE</span></div><div><strong>8.44 / 10</strong><span>CGPA</span></div><div><strong>6 months</strong><span>AI/ML internship</span></div></div>
+            </div>
+          </div>
+        </section>
+
+        <section className="section-wrap content-section" id="skills">
+          <div className="section-heading"><div><div className="section-kicker">02 / TOOLKIT</div><h2>Skills & technologies</h2></div><p>A growing toolkit across hardware, software and intelligent systems.</p></div>
+          <div className="skills-grid">{skills.map(([title,...items],i)=><article className="skill-card" key={title}><span className="skill-index">0{i+1}</span><h3>{title}</h3><div className="tag-list">{items.map(t=><span className="tag" key={t}>{t}</span>)}</div></article>)}</div>
+        </section>
+
+        <section className="section-wrap content-section" id="projects">
+          <div className="section-heading"><div><div className="section-kicker">03 / SELECTED WORK</div><h2>Projects with purpose.</h2></div><p>Hands-on explorations in robotics, machine learning and full-stack engineering.</p></div>
+          <div className="projects-grid">{projects.map(p=>{const Icon=p.icon;const destination=p.link || `${GITHUB}?tab=repositories`;return <a className="project-card project-link" key={p.number} href={destination} target="_blank" rel="noreferrer" aria-label={`Open ${p.title} on GitHub`}><div className="project-top"><span className="project-number">{p.number} / 06</span><span className="project-icon"><Icon size={21}/></span></div><div className="project-type">{p.type}</div><h3>{p.title}</h3><p>{p.description}</p><div className="tag-list">{p.tags.map(t=><span className="tag" key={t}>{t}</span>)}</div><div className="project-bottom"><span className={p.status==="IN PROGRESS"?"status-pill progress":"status-pill"}>{p.status}</span><span className="project-open-label">{p.link ? "VIEW REPOSITORY" : "BROWSE GITHUB"} <ArrowUpRight size={16}/></span></div></a>})}</div>
+        </section>
+
+        <section className="section-wrap content-section" id="experience">
+          <div className="section-kicker">04 / EXPERIENCE & EDUCATION</div>
+          <div className="timeline-grid">
+            <div><h2>Experience</h2><article className="timeline-card"><div className="timeline-date">JUNE 2026 — DECEMBER 2026</div><h3>AI/ML Intern</h3><div className="timeline-org">Tharas Systems and Solutions · Hyderabad</div><ul><li>Worked on AI/ML projects involving data processing, machine-learning model development and practical problem-solving.</li><li>Applied Python and machine-learning concepts to develop and evaluate software-based solutions.</li><li>Gained hands-on experience developing, integrating and improving AI/ML applications.</li></ul><span className="status-pill">COMPLETED</span></article></div>
+            <div><h2>Education</h2><article className="timeline-card"><div className="timeline-date">2024 — 2028</div><h3>Bachelor of Technology</h3><div className="timeline-org">Electronics and Communication Engineering</div><p>KL University · Hyderabad, Telangana</p><div className="education-score"><GraduationCap size={18}/><strong>8.44 / 10 CGPA</strong></div><p className="small-note">Academic focus and interests: digital electronics, Verilog HDL, FPGA fundamentals, embedded systems, robotics and AI/ML.</p></article></div>
+          </div>
+        </section>
+
+        <section className="section-wrap content-section" id="research">
+          <div className="section-heading"><div><div className="section-kicker">05 / RESEARCH</div><h2>Exploring beyond the build.</h2></div><p>Research work focused on practical engineering problems and emerging technologies.</p></div>
+          <div className="research-list">
+            <article className="research-item"><div className="research-icon"><BookOpen/></div><div><span className="project-type">CO-AUTHORED PAPER · COMPLETED</span><h3>Containment of Ransomware Through Network Isolation and Detection Using a Dual-Layered Defense System</h3><p>Explored ransomware detection and containment using network isolation, Access Control Lists (ACLs) and Syslog monitoring through Cisco Packet Tracer simulations.</p></div><span className="research-count">01</span></article>
+            <article className="research-item"><div className="research-icon"><RadioTower/></div><div><span className="project-type">ONGOING RESEARCH</span><h3>Energy-Efficient MIMO Techniques for IoT</h3><p>Collaborating on research into Multiple-Input Multiple-Output (MIMO) technology and energy-efficient wireless communication techniques for IoT applications.</p></div><span className="research-count">02</span></article>
+          </div>
+        </section>
+
+        <section className="contact-section" id="contact"><div className="section-wrap contact-inner"><div className="section-kicker">06 / GET IN TOUCH</div><h2>Have an idea?<br/><span className="gradient-text">Let's make it real.</span></h2><p>I'm interested in learning, collaborating and exploring opportunities in robotics, embedded systems, hardware and AI/ML.</p><a className="button button-primary" href={`mailto:${EMAIL}`}>Say hello <ArrowUpRight size={17}/></a><div className="contact-links"><a href={`mailto:${EMAIL}`}><Mail size={17}/> {EMAIL}</a><a href={LINKEDIN} target="_blank" rel="noreferrer"><Linkedin size={17}/> LinkedIn <ExternalLink size={13}/></a><a href={GITHUB} target="_blank" rel="noreferrer"><Github size={17}/> GitHub <ExternalLink size={13}/></a></div></div></section>
+      </main>
+      <footer className="footer section-wrap"><a className="brand" href="#home"><span className="brand-mark">P.</span><span>PARIPURNA<span className="brand-dot">/</span>ROBOTICS</span></a><span>Designed & built with curiosity · © {new Date().getFullYear()} Mahankali Paripurna Laxmi</span><a href="#home" className="back-top">BACK TO TOP ↑</a></footer>
+    </div>
+  );
+}
+
+createRoot(document.getElementById("root")).render(<React.StrictMode><App /></React.StrictMode>);
